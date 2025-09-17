@@ -1,0 +1,10 @@
+{
+  "name": "developer-intel",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["apps/*", "services/*", "packages/*"],
+  "scripts": {
+    "dev:web": "pnpm --filter @devintel/web dev",
+    "dev:api": "pnpm --filter @devintel/api dev"
+  }
+}
